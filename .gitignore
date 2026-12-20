@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.asi
+*.dll
+
+# Local editor / OS files
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini
